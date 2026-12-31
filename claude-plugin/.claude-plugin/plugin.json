@@ -37,7 +37,7 @@
     "conversation-tagging",
     "team-assignment"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.eclincher.com/mcp",
   "supportUrl": "https://www.eclincher.com/",
   "privacyPolicyUrl": "https://www.eclincher.com/privacy-policy",
